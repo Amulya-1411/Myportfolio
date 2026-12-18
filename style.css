@@ -502,7 +502,7 @@ footer {
         display: flex;
         flex-direction: column;
     }
-
+}
 /* ===== Enhanced Project Cards ===== */
 
 .project-card {
@@ -595,6 +595,4 @@ footer {
 .project-card .project-buttons .secondary-btn:hover {
     background: #dbeafe;
     color: #1d4ed8;
-}
-
 }
